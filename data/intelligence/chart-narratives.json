@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-01T03:43:01.035Z",
-  "run_date": "2026-12-01",
+  "updated_at": "2026-12-02T11:41:39.198Z",
+  "run_date": "2026-12-02",
   "verified": true,
   "selected": [
     {
@@ -16,83 +16,85 @@
       "title_ar": "العوائد مقابل أسهم النمو",
       "reading_en": "Rising yield pressure against long-duration growth — the US10Y/QQQ relationship is not holding this session, which is where the structural argument lives.",
       "reading_ar": "ضغط العوائد مقابل أسهم النمو طويلة الأمد — علاقة US10Y/QQQ لا تصمد في هذه الجلسة، وهناك يكمن الجدل الهيكلي.",
-      "score": 122,
+      "score": 138,
       "evidence": [
-        "causal:yields-growth diverging ×7"
+        "causal:yields-growth diverging ×8",
+        "duration_pressure: building"
       ],
       "annotations": [
         {
           "type": "divergence-highlight",
           "severity": "high",
-          "label_en": "Divergence — US10Y/QQQ not confirming (7-session strain)",
-          "label_ar": "انفصال — US10Y/QQQ لا يؤكد (إجهاد 7 جلسات)",
+          "label_en": "Divergence — US10Y/QQQ not confirming (8-session strain)",
+          "label_ar": "انفصال — US10Y/QQQ لا يؤكد (إجهاد 8 جلسات)",
           "evidence": [
-            "convergence:diverges:yields-growth:chain=7"
+            "convergence:diverges:yields-growth:chain=8"
           ]
         },
         {
           "type": "transition-label",
           "severity": "elevated",
-          "label_en": "Regime shift — duration pressure building → neutral",
-          "label_ar": "تحوّل النظام — duration pressure: building ← neutral",
+          "label_en": "Regime shift — duration pressure neutral → building",
+          "label_ar": "تحوّل النظام — duration pressure: neutral ← building",
           "evidence": [
-            "cognition:timeline:duration_pressure:building->neutral:2026-12-01"
+            "cognition:timeline:duration_pressure:neutral->building:2026-12-02"
           ]
         },
         {
-          "type": "catalyst-zone",
-          "severity": "info",
-          "label_en": "Catalyst window — Initial Jobless Claims (2026-12-03)",
-          "label_ar": "نافذة محفز — Initial Jobless Claims (2026-12-03)",
+          "type": "pressure-band",
+          "severity": "elevated",
+          "label_en": "Stored pressure — yield pressure 3/5",
+          "label_ar": "ضغط مخزّن — 3/5",
           "evidence": [
-            "pulse:catalyst:Initial Jobless Claims:2026-12-03"
+            "macro:pressure:yield_pressure:3"
           ]
         }
       ],
       "attribution": "Chart: TradingView · Quotes: sourced market providers"
     },
     {
-      "id": "breadth-confirmation",
-      "kind": "cross-asset",
-      "visual_type": "breadth",
+      "id": "liquidity-beta",
+      "kind": "liquidity",
+      "visual_type": "liquidity-pressure",
       "symbols": [
-        "AMEX:SPY",
-        "AMEX:RSP"
+        "CRYPTO:BTCUSD",
+        "NASDAQ:QQQ"
       ],
-      "title_en": "Cap-weighted vs equal-weight breadth",
-      "title_ar": "المؤشر الموزون مقابل الوزن المتساوي",
-      "reading_en": "The cap-weighted index against its equal-weight twin — the cleanest visual of whether participation confirms headline strength or megacaps are carrying a thinning tape.",
-      "reading_ar": "المؤشر الموزون بالقيمة مقابل نظيره متساوي الوزن — أوضح قراءة بصرية لما إذا كانت المشاركة تؤكد قوة المؤشر أم أن الشركات الكبرى تحمل سوقاً يضيق.",
-      "score": 38,
+      "title_en": "Liquidity beta",
+      "title_ar": "بيتا السيولة",
+      "reading_en": "Crypto against the growth complex — the marginal liquidity read: when the liquidity beta decouples, funding conditions are usually speaking first.",
+      "reading_ar": "الكريبتو مقابل قطاع النمو — قراءة السيولة الهامشية: حين تنفصل بيتا السيولة، تكون أوضاع التمويل عادة أول من يتكلم.",
+      "score": 70,
       "evidence": [
-        "breadth_state: deteriorating ×1"
+        "causal:liquidity-beta diverging ×1",
+        "liquidity_pressure 5/5"
       ],
       "annotations": [
         {
           "type": "divergence-highlight",
           "severity": "elevated",
-          "label_en": "Divergence — SPY/IWM not confirming",
-          "label_ar": "انفصال — SPY/IWM لا يؤكد",
+          "label_en": "Divergence — BTC/QQQ not confirming",
+          "label_ar": "انفصال — BTC/QQQ لا يؤكد",
           "evidence": [
-            "convergence:diverges:breadth-link:chain=1"
+            "convergence:diverges:liquidity-beta:chain=1"
           ]
         },
         {
-          "type": "transition-label",
-          "severity": "elevated",
-          "label_en": "Regime shift — breadth state confirming → deteriorating",
-          "label_ar": "تحوّل النظام — breadth state: confirming ← deteriorating",
+          "type": "pressure-band",
+          "severity": "high",
+          "label_en": "Stored pressure — liquidity pressure 5/5",
+          "label_ar": "ضغط مخزّن — 5/5",
           "evidence": [
-            "cognition:timeline:breadth_state:confirming->deteriorating:2026-12-01"
+            "macro:pressure:liquidity_pressure:5"
           ]
         },
         {
           "type": "catalyst-zone",
           "severity": "info",
-          "label_en": "Catalyst window — Initial Jobless Claims (2026-12-03)",
-          "label_ar": "نافذة محفز — Initial Jobless Claims (2026-12-03)",
+          "label_en": "Catalyst window — RBA Rate Decision (2026-12-08)",
+          "label_ar": "نافذة محفز — RBA Rate Decision (2026-12-08)",
           "evidence": [
-            "pulse:catalyst:Initial Jobless Claims:2026-12-03"
+            "pulse:catalyst:RBA Rate Decision:2026-12-08"
           ]
         }
       ],
