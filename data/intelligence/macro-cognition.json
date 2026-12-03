@@ -1,17 +1,28 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-02T11:41:39.143Z",
-  "run_date": "2026-12-02",
+  "updated_at": "2026-12-03T15:45:11.081Z",
+  "run_date": "2026-12-03",
   "verified": true,
   "conviction": {
     "state": "crowded-positioning",
     "regime_confidence": "high",
-    "confirmations": 7,
-    "contradictions": 2,
+    "confirmations": 2,
+    "contradictions": 7,
     "en": "Positioning is crowded — leadership, concentration, and speculative appetite are stacked on the same trade.",
     "ar": "التمركزات مزدحمة — القيادة والتركز وشهية المضاربة متراكمة على الصفقة نفسها."
   },
-  "contradictions": [],
+  "contradictions": [
+    {
+      "id": "leadership-vs-participation",
+      "sessions": 1,
+      "escalated": false,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "active_today": true,
+      "en": "Growth leadership extending while small-cap participation deteriorates.",
+      "ar": "قيادة النمو تمتد بينما تتدهور مشاركة الأسهم الصغيرة."
+    }
+  ],
   "structure": {
     "class": "crowded-trade",
     "en": "Crowded trade structure — narrow leadership and elevated AI concentration persisting across sessions.",
@@ -41,9 +52,9 @@
         "ar": "ضغط التناوب الدفاعي"
       },
       "speculative_pressure": {
-        "score": 1,
-        "base_score": 0,
-        "state": "accumulating",
+        "score": 0,
+        "base_score": 1,
+        "state": "releasing",
         "en": "Speculative appetite buildup",
         "ar": "تراكم شهية المضاربة"
       },
@@ -56,8 +67,8 @@
       },
       "yield_pressure": {
         "score": 3,
-        "base_score": 2,
-        "state": "accumulating",
+        "base_score": 3,
+        "state": "steady",
         "en": "Yield stress accumulation",
         "ar": "تراكم ضغط العوائد"
       }
@@ -82,7 +93,7 @@
     },
     {
       "id": "bullish-continuation",
-      "status": "active",
+      "status": "watch",
       "en": "Bullish continuation — would require confirming breadth, contained volatility, and no persistent contradictions; broad participation is the confirming signal.",
       "ar": "الاستمرار الصاعد — يتطلب اتساعاً مؤكِّداً وتقلباً محتوى وغياب تناقضات مستمرة؛ المشاركة الواسعة هي إشارة التأكيد.",
       "derived_from": [
@@ -123,8 +134,8 @@
     {
       "id": "invalidation-path",
       "status": "monitor",
-      "en": "Invalidation path — the base case breaks if breadth flips to deterioration while volatility leaves its current regime; that combination overrides every continuation scenario.",
-      "ar": "مسار الإبطال — تنكسر الحالة الأساسية إذا انقلب الاتساع إلى التدهور مع خروج التقلب من نظامه الحالي؛ هذا المزيج يلغي كل سيناريوهات الاستمرار.",
+      "en": "Invalidation path — the base case breaks if breadth deterioration extends further while volatility leaves its current regime; that combination overrides every continuation scenario.",
+      "ar": "مسار الإبطال — تنكسر الحالة الأساسية إذا امتد تدهور الاتساع أكثر مع خروج التقلب من نظامه الحالي؛ هذا المزيج يلغي كل سيناريوهات الاستمرار.",
       "derived_from": [
         "breadth_state",
         "volatility_regime"
@@ -146,5 +157,5 @@
     "reason_en": "crowded positioning",
     "reason_ar": "تمركزات مزدحمة"
   },
-  "macro_note": "Macro cognition — conviction: crowded-positioning; structure: crowded-trade; contradictions active: 0 (0 escalated); elevated pressure tracks: 3."
+  "macro_note": "Macro cognition — conviction: crowded-positioning; structure: crowded-trade; contradictions active: 1 (0 escalated); elevated pressure tracks: 3."
 }
