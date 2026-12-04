@@ -1,50 +1,61 @@
 {
   "version": "2.0",
   "product": "Daily Market Brief 2.0",
-  "updated_at": "2026-12-04T08:55:00.472Z",
+  "updated_at": "2026-12-04T21:26:13.522Z",
   "run_date": "2026-12-04",
   "verified": true,
   "desk_lead": {
-    "en": "Macro Desk: The regime picture moved: market fragility: building -> elevated; breadth state: mixed -> deteriorating; volatility regime: normal -> elevated. Regime coherence 20/100 — cross-asset relationships are openly conflicted this session. The US10Y/QQQ link is not holding — a 10-session strain; that is where the tape's internal argument lives.",
-    "ar": "مكتب الماكرو: صورة النظام تحركت عبر تحولات موثقة جديدة. اتساق النظام 20/100 — العلاقات بين الأصول متضاربة بوضوح في هذه الجلسة. رابط US10Y/QQQ لا يصمد — إجهاد مستمر منذ 10 جلسات؛ وهناك يكمن الجدل الداخلي للسوق."
+    "en": "Macro Desk: The regime picture moved: momentum concentration: narrow-megacap -> broadening; duration pressure: neutral -> relaxing; market fragility: building -> elevated. Regime coherence 63/100 — the tape is internally tense; confirmations and divergences are competing. The DXY/GOLD link is not holding — a 2-session strain; that is where the tape's internal argument lives.",
+    "ar": "مكتب الماكرو: صورة النظام تحركت عبر تحولات موثقة جديدة. اتساق النظام 63/100 — السوق مشدود داخلياً؛ التأكيدات والانفصالات تتنافس. رابط DXY/GOLD لا يصمد — إجهاد مستمر منذ 2 جلسات؛ وهناك يكمن الجدل الداخلي للسوق."
   },
   "regime": {
-    "state": "crowded-trade",
-    "state_ar": "crowded-trade",
+    "state": "stable-structure",
+    "state_ar": "stable-structure",
     "coherence": {
-      "score": 20,
-      "band": "conflicted",
+      "score": 63,
+      "band": "tense",
       "observed_links": 8,
-      "en": "Regime coherence 20/100 — cross-asset relationships are openly conflicted this session.",
-      "ar": "اتساق النظام 20/100 — العلاقات بين الأصول متضاربة بوضوح في هذه الجلسة."
+      "en": "Regime coherence 63/100 — the tape is internally tense; confirmations and divergences are competing.",
+      "ar": "اتساق النظام 63/100 — السوق مشدود داخلياً؛ التأكيدات والانفصالات تتنافس."
     },
-    "conviction": "crowded-positioning",
+    "conviction": "increasingly-confirmed",
     "volatility": "elevated"
   },
   "what_changed": [
+    {
+      "date": "2026-12-04",
+      "dimension": "momentum_concentration",
+      "from": "narrow-megacap",
+      "to": "broadening",
+      "note": "momentum concentration: narrow-megacap -> broadening"
+    },
+    {
+      "date": "2026-12-04",
+      "dimension": "duration_pressure",
+      "from": "neutral",
+      "to": "relaxing",
+      "note": "duration pressure: neutral -> relaxing"
+    },
     {
       "date": "2026-12-04",
       "dimension": "market_fragility",
       "from": "building",
       "to": "elevated",
       "note": "market fragility: building -> elevated"
-    },
-    {
-      "date": "2026-12-04",
-      "dimension": "breadth_state",
-      "from": "mixed",
-      "to": "deteriorating",
-      "note": "breadth state: mixed -> deteriorating"
-    },
-    {
-      "date": "2026-12-04",
-      "dimension": "volatility_regime",
-      "from": "normal",
-      "to": "elevated",
-      "note": "volatility regime: normal -> elevated"
     }
   ],
   "confirms": [
+    {
+      "id": "yields-growth",
+      "legs": [
+        "us10y",
+        "qqq"
+      ],
+      "state": "confirming",
+      "chain_strength": 1,
+      "en": "Rising yields pressure long-duration growth equities",
+      "ar": "ارتفاع العوائد يضغط على أسهم النمو طويلة الأمد"
+    },
     {
       "id": "yields-dollar",
       "legs": [
@@ -55,19 +66,17 @@
       "chain_strength": 4,
       "en": "Yield support typically firms the dollar",
       "ar": "دعم العوائد يقوّي الدولار عادة"
-    }
-  ],
-  "diverges": [
+    },
     {
-      "id": "yields-growth",
+      "id": "ai-growth",
       "legs": [
-        "us10y",
+        "nvda",
         "qqq"
       ],
-      "state": "diverging",
-      "chain_strength": 10,
-      "en": "Rising yields pressure long-duration growth equities",
-      "ar": "ارتفاع العوائد يضغط على أسهم النمو طويلة الأمد"
+      "state": "confirming",
+      "chain_strength": 1,
+      "en": "AI leadership drives the growth complex",
+      "ar": "قيادة الذكاء الاصطناعي تحرك قطاع النمو"
     },
     {
       "id": "liquidity-beta",
@@ -75,11 +84,24 @@
         "btc",
         "qqq"
       ],
-      "state": "diverging",
-      "chain_strength": 3,
+      "state": "confirming",
+      "chain_strength": 1,
       "en": "Crypto trades as the liquidity beta of the growth complex",
       "ar": "الكريبتو يتحرك كبيتا السيولة لقطاع النمو"
     },
+    {
+      "id": "breadth-link",
+      "legs": [
+        "spy",
+        "iwm"
+      ],
+      "state": "confirming",
+      "chain_strength": 3,
+      "en": "Healthy advances carry small caps with the index",
+      "ar": "الصعود الصحي يحمل الأسهم الصغيرة مع المؤشر"
+    }
+  ],
+  "diverges": [
     {
       "id": "dollar-gold",
       "legs": [
@@ -92,15 +114,15 @@
       "ar": "تقوّي الدولار يضغط على الذهب عادة"
     },
     {
-      "id": "ai-growth",
+      "id": "vix-equities",
       "legs": [
-        "nvda",
-        "qqq"
+        "vix",
+        "spy"
       ],
       "state": "diverging",
       "chain_strength": 2,
-      "en": "AI leadership drives the growth complex",
-      "ar": "قيادة الذكاء الاصطناعي تحرك قطاع النمو"
+      "en": "Rising hedging demand pressures the equity tape",
+      "ar": "ارتفاع طلب التحوط يضغط على حركة الأسهم"
     },
     {
       "id": "yields-bonds",
@@ -114,18 +136,7 @@
       "ar": "ارتفاع العوائد يخفض السندات طويلة الأمد"
     }
   ],
-  "contradictions": [
-    {
-      "id": "concentration-vs-breadth",
-      "sessions": 1,
-      "escalated": false,
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "active_today": true,
-      "en": "Extreme AI concentration against deteriorating market breadth.",
-      "ar": "تركز حاد في الذكاء الاصطناعي مقابل تدهور اتساع السوق."
-    }
-  ],
+  "contradictions": [],
   "pressure_active": [
     {
       "track": "liquidity_pressure",
@@ -143,8 +154,8 @@
     },
     {
       "track": "yield_pressure",
-      "score": 3,
-      "state": "steady",
+      "score": 2,
+      "state": "releasing",
       "en": "Yield stress accumulation",
       "ar": "تراكم ضغط العوائد"
     }
@@ -192,230 +203,230 @@
   "most_sensitive_assets": [
     {
       "rank": 1,
-      "asset": "US10Y",
-      "score": 92,
-      "live_change_pct": 4.702964108910887,
+      "asset": "QQQ",
+      "score": 75,
+      "live_change_pct": -2.6407,
       "drivers_en": [
-        "sourced move magnitude +4.70%",
-        "diverging yields/growth relationship",
-        "confirming yields/dollar relationship"
+        "sourced move magnitude -2.64%",
+        "confirming yields/growth relationship",
+        "confirming ai/growth relationship"
       ],
       "drivers_ar": [
-        "حجم التحرك الموثق +4.70%",
-        "تباعد في علاقة yields/growth",
-        "تأكيد في علاقة yields/dollar"
+        "حجم التحرك الموثق -2.64%",
+        "تأكيد في علاقة yields/growth",
+        "تأكيد في علاقة ai/growth"
       ]
     },
     {
       "rank": 2,
-      "asset": "QQQ",
-      "score": 89,
-      "live_change_pct": 0.8855,
+      "asset": "US10Y",
+      "score": 67,
+      "live_change_pct": 2.0109750152346164,
       "drivers_en": [
-        "sourced move magnitude +0.89%",
-        "diverging yields/growth relationship",
-        "diverging ai/growth relationship"
+        "sourced move magnitude +2.01%",
+        "confirming yields/growth relationship",
+        "confirming yields/dollar relationship"
       ],
       "drivers_ar": [
-        "حجم التحرك الموثق +0.89%",
-        "تباعد في علاقة yields/growth",
-        "تباعد في علاقة ai/growth"
+        "حجم التحرك الموثق +2.01%",
+        "تأكيد في علاقة yields/growth",
+        "تأكيد في علاقة yields/dollar"
       ]
     },
     {
       "rank": 3,
-      "asset": "DXY",
-      "score": 69,
-      "live_change_pct": 0.7270811380400425,
+      "asset": "SPY",
+      "score": 66,
+      "live_change_pct": -1.5017,
       "drivers_en": [
-        "sourced move magnitude +0.73%",
+        "sourced move magnitude -1.50%",
+        "diverging vix/equities relationship",
+        "confirming breadth/link relationship"
+      ],
+      "drivers_ar": [
+        "حجم التحرك الموثق -1.50%",
+        "تباعد في علاقة vix/equities",
+        "تأكيد في علاقة breadth/link"
+      ]
+    },
+    {
+      "rank": 4,
+      "asset": "DXY",
+      "score": 54,
+      "live_change_pct": 0.5115432512692845,
+      "drivers_en": [
+        "sourced move magnitude +0.51%",
         "confirming yields/dollar relationship",
         "diverging dollar/gold relationship"
       ],
       "drivers_ar": [
-        "حجم التحرك الموثق +0.73%",
+        "حجم التحرك الموثق +0.51%",
         "تأكيد في علاقة yields/dollar",
         "تباعد في علاقة dollar/gold"
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "asset": "BTC",
-      "score": 56,
-      "live_change_pct": -9.4181,
+      "score": 49,
+      "live_change_pct": -11.0846,
       "drivers_en": [
-        "sourced move magnitude -9.42%",
-        "diverging liquidity/beta relationship",
+        "sourced move magnitude -11.08%",
+        "confirming liquidity/beta relationship",
         "liquidity pressure at 5/5"
       ],
       "drivers_ar": [
-        "حجم التحرك الموثق -9.42%",
-        "تباعد في علاقة liquidity/beta",
+        "حجم التحرك الموثق -11.08%",
+        "تأكيد في علاقة liquidity/beta",
         "مسار ضغط نشط عند 5/5"
-      ]
-    },
-    {
-      "rank": 5,
-      "asset": "GOLD",
-      "score": 53,
-      "live_change_pct": 2.2092,
-      "drivers_en": [
-        "sourced move magnitude +2.21%",
-        "diverging dollar/gold relationship",
-        "yield pressure at 3/5"
-      ],
-      "drivers_ar": [
-        "حجم التحرك الموثق +2.21%",
-        "تباعد في علاقة dollar/gold",
-        "مسار ضغط نشط عند 3/5"
       ]
     }
   ],
   "asset_sensitivity": [
     {
       "rank": 1,
-      "asset": "US10Y",
-      "score": 92,
-      "live_change_pct": 4.702964108910887,
+      "asset": "QQQ",
+      "score": 75,
+      "live_change_pct": -2.6407,
       "drivers_en": [
-        "sourced move magnitude +4.70%",
-        "diverging yields/growth relationship",
-        "confirming yields/dollar relationship"
+        "sourced move magnitude -2.64%",
+        "confirming yields/growth relationship",
+        "confirming ai/growth relationship"
       ],
       "drivers_ar": [
-        "حجم التحرك الموثق +4.70%",
-        "تباعد في علاقة yields/growth",
-        "تأكيد في علاقة yields/dollar"
+        "حجم التحرك الموثق -2.64%",
+        "تأكيد في علاقة yields/growth",
+        "تأكيد في علاقة ai/growth"
       ]
     },
     {
       "rank": 2,
-      "asset": "QQQ",
-      "score": 89,
-      "live_change_pct": 0.8855,
+      "asset": "US10Y",
+      "score": 67,
+      "live_change_pct": 2.0109750152346164,
       "drivers_en": [
-        "sourced move magnitude +0.89%",
-        "diverging yields/growth relationship",
-        "diverging ai/growth relationship"
+        "sourced move magnitude +2.01%",
+        "confirming yields/growth relationship",
+        "confirming yields/dollar relationship"
       ],
       "drivers_ar": [
-        "حجم التحرك الموثق +0.89%",
-        "تباعد في علاقة yields/growth",
-        "تباعد في علاقة ai/growth"
+        "حجم التحرك الموثق +2.01%",
+        "تأكيد في علاقة yields/growth",
+        "تأكيد في علاقة yields/dollar"
       ]
     },
     {
       "rank": 3,
-      "asset": "DXY",
-      "score": 69,
-      "live_change_pct": 0.7270811380400425,
+      "asset": "SPY",
+      "score": 66,
+      "live_change_pct": -1.5017,
       "drivers_en": [
-        "sourced move magnitude +0.73%",
+        "sourced move magnitude -1.50%",
+        "diverging vix/equities relationship",
+        "confirming breadth/link relationship"
+      ],
+      "drivers_ar": [
+        "حجم التحرك الموثق -1.50%",
+        "تباعد في علاقة vix/equities",
+        "تأكيد في علاقة breadth/link"
+      ]
+    },
+    {
+      "rank": 4,
+      "asset": "DXY",
+      "score": 54,
+      "live_change_pct": 0.5115432512692845,
+      "drivers_en": [
+        "sourced move magnitude +0.51%",
         "confirming yields/dollar relationship",
         "diverging dollar/gold relationship"
       ],
       "drivers_ar": [
-        "حجم التحرك الموثق +0.73%",
+        "حجم التحرك الموثق +0.51%",
         "تأكيد في علاقة yields/dollar",
         "تباعد في علاقة dollar/gold"
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "asset": "BTC",
-      "score": 56,
-      "live_change_pct": -9.4181,
+      "score": 49,
+      "live_change_pct": -11.0846,
       "drivers_en": [
-        "sourced move magnitude -9.42%",
-        "diverging liquidity/beta relationship",
+        "sourced move magnitude -11.08%",
+        "confirming liquidity/beta relationship",
         "liquidity pressure at 5/5"
       ],
       "drivers_ar": [
-        "حجم التحرك الموثق -9.42%",
-        "تباعد في علاقة liquidity/beta",
+        "حجم التحرك الموثق -11.08%",
+        "تأكيد في علاقة liquidity/beta",
         "مسار ضغط نشط عند 5/5"
-      ]
-    },
-    {
-      "rank": 5,
-      "asset": "GOLD",
-      "score": 53,
-      "live_change_pct": 2.2092,
-      "drivers_en": [
-        "sourced move magnitude +2.21%",
-        "diverging dollar/gold relationship",
-        "yield pressure at 3/5"
-      ],
-      "drivers_ar": [
-        "حجم التحرك الموثق +2.21%",
-        "تباعد في علاقة dollar/gold",
-        "مسار ضغط نشط عند 3/5"
       ]
     },
     {
       "rank": 6,
-      "asset": "VIX",
-      "score": 53,
-      "live_change_pct": -3.0510018214936325,
-      "drivers_en": [
-        "sourced move magnitude -3.05%",
-        "direct relevance to the next scheduled catalyst"
-      ],
-      "drivers_ar": [
-        "حجم التحرك الموثق -3.05%",
-        "حساسية مباشرة للمحفز المجدول التالي"
-      ]
-    },
-    {
-      "rank": 7,
       "asset": "NVDA",
-      "score": 35,
-      "live_change_pct": -0.758,
+      "score": 49,
+      "live_change_pct": -7.8103,
       "drivers_en": [
-        "sourced move magnitude -0.76%",
-        "diverging ai/growth relationship",
+        "sourced move magnitude -7.81%",
+        "confirming ai/growth relationship",
         "concentration pressure at 5/5"
       ],
       "drivers_ar": [
-        "حجم التحرك الموثق -0.76%",
-        "تباعد في علاقة ai/growth",
+        "حجم التحرك الموثق -7.81%",
+        "تأكيد في علاقة ai/growth",
         "مسار ضغط نشط عند 5/5"
       ]
     },
     {
-      "rank": 8,
-      "asset": "SPY",
-      "score": 28,
-      "live_change_pct": 0.0433,
+      "rank": 7,
+      "asset": "VIX",
+      "score": 44,
+      "live_change_pct": -0.5919854280510135,
       "drivers_en": [
-        "sourced move magnitude +0.04%",
-        "concentration pressure at 5/5",
+        "sourced move magnitude -0.59%",
+        "diverging vix/equities relationship",
         "direct relevance to the next scheduled catalyst"
       ],
       "drivers_ar": [
-        "حجم التحرك الموثق +0.04%",
-        "مسار ضغط نشط عند 5/5",
+        "حجم التحرك الموثق -0.59%",
+        "تباعد في علاقة vix/equities",
         "حساسية مباشرة للمحفز المجدول التالي"
+      ]
+    },
+    {
+      "rank": 8,
+      "asset": "GOLD",
+      "score": 28,
+      "live_change_pct": 1.193,
+      "drivers_en": [
+        "sourced move magnitude +1.19%",
+        "diverging dollar/gold relationship"
+      ],
+      "drivers_ar": [
+        "حجم التحرك الموثق +1.19%",
+        "تباعد في علاقة dollar/gold"
       ]
     },
     {
       "rank": 9,
       "asset": "OIL",
-      "score": 12,
-      "live_change_pct": 1.0315533980582454,
+      "score": 9,
+      "live_change_pct": 0.7888349514563002,
       "drivers_en": [
-        "sourced move magnitude +1.03%"
+        "sourced move magnitude +0.79%"
       ],
       "drivers_ar": [
-        "حجم التحرك الموثق +1.03%"
+        "حجم التحرك الموثق +0.79%"
       ]
     }
   ],
   "monitoring_checklist": [
     {
       "id": "breadth-confirmation",
-      "en": "Watch whether breadth repairs enough to confirm index strength; participation is the active fault line.",
-      "ar": "راقب ما إذا كان اتساع السوق يستعيد تماسكه بما يؤكد قوة المؤشرات؛ فالمشاركة هي موضع الضغط الحالي.",
+      "en": "Watch whether breadth continues to confirm index strength across the next sourced cycle.",
+      "ar": "راقب استمرار اتساع السوق في تأكيد قوة المؤشرات خلال دورة البيانات الموثقة التالية.",
       "source": "breadth_state"
     },
     {
@@ -444,8 +455,8 @@
     }
   ],
   "risk_framing": {
-    "en": "The regime carries 1 active structural contradiction(s); conviction should be read through confirmation, not headline direction.",
-    "ar": "يحمل النظام 1 من التناقضات الهيكلية النشطة؛ وتُقرأ القناعة عبر إشارات التأكيد لا عبر اتجاه العناوين."
+    "en": "The current regime has no active structural contradiction in the verified stack, but confirmation remains conditional on breadth, volatility, and the next catalyst.",
+    "ar": "لا يظهر في المنظومة الموثقة تناقض هيكلي نشط حالياً، لكن التأكيد يبقى مشروطاً بالاتساع والتقلب والمحفز التالي."
   },
   "premium_module_contracts": [
     {

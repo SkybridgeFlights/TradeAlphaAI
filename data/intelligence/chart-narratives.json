@@ -1,51 +1,42 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-04T08:55:00.141Z",
+  "updated_at": "2026-12-04T21:26:13.308Z",
   "run_date": "2026-12-04",
   "verified": true,
   "selected": [
     {
-      "id": "yields-growth",
+      "id": "dollar-gold",
       "kind": "cross-asset",
-      "visual_type": "cross-asset-comparison",
+      "visual_type": "macro-divergence",
       "symbols": [
-        "TVC:US10Y",
-        "NASDAQ:QQQ"
+        "TVC:DXY",
+        "OANDA:XAUUSD"
       ],
-      "title_en": "Yields vs growth equities",
-      "title_ar": "العوائد مقابل أسهم النمو",
-      "reading_en": "Rising yield pressure against long-duration growth — the US10Y/QQQ relationship is not holding this session, which is where the structural argument lives.",
-      "reading_ar": "ضغط العوائد مقابل أسهم النمو طويلة الأمد — علاقة US10Y/QQQ لا تصمد في هذه الجلسة، وهناك يكمن الجدل الهيكلي.",
-      "score": 158,
+      "title_en": "Dollar vs gold",
+      "title_ar": "الدولار مقابل الذهب",
+      "reading_en": "Gold holding against a firming dollar for 2 sessions — an unusual co-move that leaves the relationship structurally unresolved.",
+      "reading_ar": "الذهب يصمد رغم تقوّي الدولار منذ 2 جلسات — تحرك متزامن غير معتاد يبقي العلاقة بين الأصلين غير محسومة هيكلياً.",
+      "score": 64,
       "evidence": [
-        "causal:yields-growth diverging ×10"
+        "causal:dollar-gold diverging ×2"
       ],
       "annotations": [
         {
           "type": "divergence-highlight",
           "severity": "high",
-          "label_en": "Divergence — US10Y/QQQ not confirming (10-session strain)",
-          "label_ar": "انفصال — US10Y/QQQ لا يؤكد (إجهاد 10 جلسات)",
+          "label_en": "Divergence — DXY/GOLD not confirming (2-session strain)",
+          "label_ar": "انفصال — DXY/GOLD لا يؤكد (إجهاد 2 جلسات)",
           "evidence": [
-            "convergence:diverges:yields-growth:chain=10"
+            "convergence:diverges:dollar-gold:chain=2"
           ]
         },
         {
-          "type": "transition-label",
-          "severity": "elevated",
-          "label_en": "Regime shift — duration pressure building → neutral",
-          "label_ar": "تحوّل النظام — duration pressure: building ← neutral",
+          "type": "catalyst-zone",
+          "severity": "info",
+          "label_en": "Catalyst window — Nonfarm Payrolls (2026-12-04)",
+          "label_ar": "نافذة محفز — Nonfarm Payrolls (2026-12-04)",
           "evidence": [
-            "cognition:timeline:duration_pressure:building->neutral:2026-12-03"
-          ]
-        },
-        {
-          "type": "pressure-band",
-          "severity": "elevated",
-          "label_en": "Stored pressure — yield pressure 3/5",
-          "label_ar": "ضغط مخزّن — 3/5",
-          "evidence": [
-            "macro:pressure:yield_pressure:3"
+            "pulse:catalyst:Nonfarm Payrolls:2026-12-04"
           ]
         }
       ],
@@ -63,19 +54,18 @@
       "title_ar": "بيتا السيولة",
       "reading_en": "Crypto against the growth complex — the marginal liquidity read: when the liquidity beta decouples, funding conditions are usually speaking first.",
       "reading_ar": "الكريبتو مقابل قطاع النمو — قراءة السيولة الهامشية: حين تنفصل بيتا السيولة، تكون أوضاع التمويل عادة أول من يتكلم.",
-      "score": 90,
+      "score": 30,
       "evidence": [
-        "causal:liquidity-beta diverging ×3",
         "liquidity_pressure 5/5"
       ],
       "annotations": [
         {
-          "type": "divergence-highlight",
-          "severity": "high",
-          "label_en": "Divergence — BTC/QQQ not confirming (3-session strain)",
-          "label_ar": "انفصال — BTC/QQQ لا يؤكد (إجهاد 3 جلسات)",
+          "type": "commentary-label",
+          "severity": "info",
+          "label_en": "Confirmation — BTC/QQQ relationship holding",
+          "label_ar": "تأكيد — علاقة BTC/QQQ صامدة",
           "evidence": [
-            "convergence:diverges:liquidity-beta:chain=3"
+            "convergence:confirms:liquidity-beta"
           ]
         },
         {
