@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-08T02:53:11.514Z",
+  "updated_at": "2026-12-08T23:58:55.807Z",
   "run_date": "2026-12-08",
   "verified": true,
   "status": "verified",
@@ -9,19 +9,20 @@
   "memory_note_ar": "تقدمت الذاكرة التحريرية الموثقة لهذه الجلسة السوقية.",
   "narratives": [
     {
-      "id": "speculative-momentum",
-      "family": "positioning",
+      "id": "narrow-leadership",
+      "family": "leadership",
       "state": "crowded",
-      "sessions": 73,
+      "sessions": 4,
       "inactive_sessions": 0,
       "first_seen": "2026-06-15",
       "last_seen": "2026-12-08",
       "last_evaluated": "2026-12-08",
       "active": true,
-      "en": "Speculative momentum remains concentrated rather than broadly distributed.",
-      "ar": "يبقى الزخم المضاربي متركزاً بدلاً من أن يتحول إلى مشاركة واسعة.",
+      "en": "Headline strength remains dependent on narrow leadership while breadth confirmation is incomplete.",
+      "ar": "لا تزال قوة المؤشرات معتمدة على قيادة ضيقة، فيما لم يكتمل تأكيد اتساع المشاركة.",
       "evidence": [
-        "pulse:ai_concentration_risk=elevated"
+        "pulse:momentum_concentration=narrow-megacap",
+        "pulse:breadth_state=deteriorating"
       ]
     },
     {
@@ -37,7 +38,7 @@
       "en": "Market fragility remains unresolved across breadth, concentration, and volatility inputs.",
       "ar": "تبقى هشاشة السوق بلا حسم عبر مؤشرات الاتساع والتركيز والتقلب.",
       "evidence": [
-        "pulse:market_fragility=building"
+        "pulse:market_fragility=elevated"
       ]
     },
     {
@@ -54,7 +55,9 @@
       "ar": "لا تزال العلاقات بين الأصول تقاوم قراءة موحدة ومتسقة للنظام السوقي.",
       "evidence": [
         "convergence:dollar-gold",
-        "convergence:yields-growth"
+        "convergence:vix-equities",
+        "convergence:yields-bonds",
+        "convergence:ai-growth"
       ]
     },
     {
@@ -71,25 +74,13 @@
       "ar": "يواصل الذهب مقاومة الضغط الذي يقترن عادة بقوة الدولار.",
       "evidence": [
         "convergence:dollar-gold",
-        "convergence:yields-growth"
+        "convergence:vix-equities",
+        "convergence:yields-bonds",
+        "convergence:ai-growth"
       ]
     }
   ],
   "archive": [
-    {
-      "id": "narrow-leadership",
-      "family": "leadership",
-      "state": "invalidated",
-      "sessions": 3,
-      "inactive_sessions": 108,
-      "first_seen": "2026-06-15",
-      "last_seen": "2026-06-18",
-      "last_evaluated": "2026-12-08",
-      "active": false,
-      "en": "Headline strength remains dependent on narrow leadership while breadth confirmation is incomplete.",
-      "ar": "لا تزال قوة المؤشرات معتمدة على قيادة ضيقة، فيما لم يكتمل تأكيد اتساع المشاركة.",
-      "evidence": []
-    },
     {
       "id": "volatility-compression",
       "family": "volatility",
@@ -133,6 +124,34 @@
       "evidence": []
     },
     {
+      "id": "speculative-momentum",
+      "family": "positioning",
+      "state": "invalidated",
+      "sessions": 72,
+      "inactive_sessions": 22,
+      "first_seen": "2026-06-15",
+      "last_seen": "2026-09-25",
+      "last_evaluated": "2026-12-08",
+      "active": false,
+      "en": "Speculative momentum remains concentrated rather than broadly distributed.",
+      "ar": "يبقى الزخم المضاربي متركزاً بدلاً من أن يتحول إلى مشاركة واسعة.",
+      "evidence": []
+    },
+    {
+      "id": "narrow-leadership",
+      "family": "leadership",
+      "state": "invalidated",
+      "sessions": 3,
+      "inactive_sessions": 108,
+      "first_seen": "2026-06-15",
+      "last_seen": "2026-06-18",
+      "last_evaluated": "2026-12-08",
+      "active": false,
+      "en": "Headline strength remains dependent on narrow leadership while breadth confirmation is incomplete.",
+      "ar": "لا تزال قوة المؤشرات معتمدة على قيادة ضيقة، فيما لم يكتمل تأكيد اتساع المشاركة.",
+      "evidence": []
+    },
+    {
       "id": "gold-resilience",
       "family": "cross-asset",
       "state": "invalidated",
@@ -144,20 +163,6 @@
       "active": false,
       "en": "Gold continues to resist the pressure normally associated with dollar strength.",
       "ar": "يواصل الذهب مقاومة الضغط الذي يقترن عادة بقوة الدولار.",
-      "evidence": []
-    },
-    {
-      "id": "speculative-momentum",
-      "family": "positioning",
-      "state": "invalidated",
-      "sessions": 72,
-      "inactive_sessions": 21,
-      "first_seen": "2026-06-15",
-      "last_seen": "2026-09-25",
-      "last_evaluated": "2026-12-01",
-      "active": false,
-      "en": "Speculative momentum remains concentrated rather than broadly distributed.",
-      "ar": "يبقى الزخم المضاربي متركزاً بدلاً من أن يتحول إلى مشاركة واسعة.",
       "evidence": []
     },
     {
@@ -189,7 +194,23 @@
       "evidence": []
     }
   ],
-  "expectations": [],
+  "expectations": [
+    {
+      "id": "narrow-leadership:breadth-broadening",
+      "narrative_id": "narrow-leadership",
+      "status": "monitoring",
+      "opened_on": "2026-12-08",
+      "opened_at_session": 4,
+      "evaluated_on": "2026-12-08",
+      "expected_dimension": "breadth_state",
+      "expected_values": [
+        "confirming"
+      ],
+      "observed_value": "deteriorating",
+      "en": "Breadth confirmation remains an open confirmation test.",
+      "ar": "يبقى تأكيد اتساع المشاركة اختباراً مفتوحاً للتأكيد."
+    }
+  ],
   "failed_expectations": [],
   "unresolved_tensions": [
     {
@@ -205,7 +226,7 @@
       "en": "Market fragility remains unresolved across breadth, concentration, and volatility inputs.",
       "ar": "تبقى هشاشة السوق بلا حسم عبر مؤشرات الاتساع والتركيز والتقلب.",
       "evidence": [
-        "pulse:market_fragility=building"
+        "pulse:market_fragility=elevated"
       ]
     },
     {
@@ -222,7 +243,9 @@
       "ar": "لا تزال العلاقات بين الأصول تقاوم قراءة موحدة ومتسقة للنظام السوقي.",
       "evidence": [
         "convergence:dollar-gold",
-        "convergence:yields-growth"
+        "convergence:vix-equities",
+        "convergence:yields-bonds",
+        "convergence:ai-growth"
       ]
     },
     {
@@ -239,7 +262,9 @@
       "ar": "يواصل الذهب مقاومة الضغط الذي يقترن عادة بقوة الدولار.",
       "evidence": [
         "convergence:dollar-gold",
-        "convergence:yields-growth"
+        "convergence:vix-equities",
+        "convergence:yields-bonds",
+        "convergence:ai-growth"
       ]
     }
   ],
@@ -266,18 +291,18 @@
     }
   ],
   "market_character": {
-    "id": "unresolved-tension",
-    "en": "Unresolved tension",
-    "ar": "توتر غير محسوم"
+    "id": "fragile-optimism",
+    "en": "Fragile optimism",
+    "ar": "تفاؤل هش"
   },
   "current_focus": [
     {
       "kind": "narrative",
-      "id": "speculative-momentum",
+      "id": "narrow-leadership",
       "state": "crowded",
-      "sessions": 73,
-      "en": "Speculative momentum remains concentrated rather than broadly distributed.",
-      "ar": "يبقى الزخم المضاربي متركزاً بدلاً من أن يتحول إلى مشاركة واسعة."
+      "sessions": 4,
+      "en": "Headline strength remains dependent on narrow leadership while breadth confirmation is incomplete.",
+      "ar": "لا تزال قوة المؤشرات معتمدة على قيادة ضيقة، فيما لم يكتمل تأكيد اتساع المشاركة."
     },
     {
       "kind": "narrative",
@@ -313,19 +338,6 @@
     }
   ],
   "timeline": [
-    {
-      "id": "2026-11-03:persisted:cross-asset-conflict",
-      "date": "2026-11-03",
-      "kind": "persisted",
-      "narrative_id": "cross-asset-conflict",
-      "en": "Cross-asset relationships continue to resist a single coherent regime reading.",
-      "ar": "لا تزال العلاقات بين الأصول تقاوم قراءة موحدة ومتسقة للنظام السوقي.",
-      "evidence": [
-        "convergence:yields-bonds",
-        "convergence:dollar-gold",
-        "convergence:vix-equities"
-      ]
-    },
     {
       "id": "2026-11-03:changed:gold-resilience",
       "date": "2026-11-03",
@@ -1357,6 +1369,18 @@
       "evidence": [
         "convergence:dollar-gold",
         "convergence:yields-growth"
+      ]
+    },
+    {
+      "id": "2026-12-08:changed:narrow-leadership",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "narrative_id": "narrow-leadership",
+      "en": "Headline strength remains dependent on narrow leadership while breadth confirmation is incomplete.",
+      "ar": "لا تزال قوة المؤشرات معتمدة على قيادة ضيقة، فيما لم يكتمل تأكيد اتساع المشاركة.",
+      "evidence": [
+        "pulse:momentum_concentration=narrow-megacap",
+        "pulse:breadth_state=deteriorating"
       ]
     }
   ],
