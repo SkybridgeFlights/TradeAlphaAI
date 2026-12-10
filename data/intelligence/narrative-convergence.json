@@ -1,40 +1,40 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-08T23:58:55.744Z",
-  "run_date": "2026-12-08",
+  "updated_at": "2026-12-10T04:00:25.210Z",
+  "run_date": "2026-12-10",
   "verified": true,
   "coherence": {
-    "score": 15,
-    "band": "conflicted",
+    "score": 88,
+    "band": "coherent",
     "observed_links": 8,
-    "en": "Regime coherence 15/100 — cross-asset relationships are openly conflicted this session.",
-    "ar": "اتساق النظام 15/100 — العلاقات بين الأصول متضاربة بوضوح في هذه الجلسة."
+    "en": "Regime coherence 88/100 — the observed cross-asset tape is largely aligned.",
+    "ar": "اتساق النظام 88/100 — حركة الأصول المرصودة متوافقة إلى حد كبير."
   },
   "transition_velocity": {
-    "events_5d": 13,
+    "events_5d": 11,
     "band": "accelerating"
   },
   "what_changed": [
     {
-      "date": "2026-12-08",
+      "date": "2026-12-10",
       "dimension": "market_fragility",
-      "from": "building",
-      "to": "elevated",
-      "note": "market fragility: building -> elevated"
-    },
-    {
-      "date": "2026-12-08",
-      "dimension": "breadth_state",
-      "from": "mixed",
-      "to": "deteriorating",
-      "note": "breadth state: mixed -> deteriorating"
-    },
-    {
-      "date": "2026-12-08",
-      "dimension": "ai_concentration_risk",
       "from": "elevated",
-      "to": "contained",
-      "note": "ai concentration risk: elevated -> contained"
+      "to": "building",
+      "note": "market fragility: elevated -> building"
+    },
+    {
+      "date": "2026-12-10",
+      "dimension": "breadth_state",
+      "from": "deteriorating",
+      "to": "confirming",
+      "note": "breadth state: deteriorating -> confirming"
+    },
+    {
+      "date": "2026-12-10",
+      "dimension": "ai_concentration_risk",
+      "from": "contained",
+      "to": "elevated",
+      "note": "ai concentration risk: contained -> elevated"
     }
   ],
   "confirms": [
@@ -45,7 +45,7 @@
         "qqq"
       ],
       "state": "confirming",
-      "chain_strength": 2,
+      "chain_strength": 3,
       "en": "Rising yields pressure long-duration growth equities",
       "ar": "ارتفاع العوائد يضغط على أسهم النمو طويلة الأمد"
     },
@@ -56,44 +56,20 @@
         "dxy"
       ],
       "state": "confirming",
-      "chain_strength": 5,
+      "chain_strength": 6,
       "en": "Yield support typically firms the dollar",
       "ar": "دعم العوائد يقوّي الدولار عادة"
-    }
-  ],
-  "diverges": [
+    },
     {
       "id": "dollar-gold",
       "legs": [
         "dxy",
         "gold"
       ],
-      "state": "diverging",
-      "chain_strength": 3,
+      "state": "confirming",
+      "chain_strength": 1,
       "en": "A firming dollar typically pressures gold",
       "ar": "تقوّي الدولار يضغط على الذهب عادة"
-    },
-    {
-      "id": "vix-equities",
-      "legs": [
-        "vix",
-        "spy"
-      ],
-      "state": "diverging",
-      "chain_strength": 3,
-      "en": "Rising hedging demand pressures the equity tape",
-      "ar": "ارتفاع طلب التحوط يضغط على حركة الأسهم"
-    },
-    {
-      "id": "yields-bonds",
-      "legs": [
-        "us10y",
-        "tlt"
-      ],
-      "state": "diverging",
-      "chain_strength": 3,
-      "en": "Rising yields mark down long-duration bonds",
-      "ar": "ارتفاع العوائد يخفض السندات طويلة الأمد"
     },
     {
       "id": "ai-growth",
@@ -101,7 +77,7 @@
         "nvda",
         "qqq"
       ],
-      "state": "diverging",
+      "state": "confirming",
       "chain_strength": 1,
       "en": "AI leadership drives the growth complex",
       "ar": "قيادة الذكاء الاصطناعي تحرك قطاع النمو"
@@ -112,7 +88,7 @@
         "btc",
         "qqq"
       ],
-      "state": "diverging",
+      "state": "confirming",
       "chain_strength": 1,
       "en": "Crypto trades as the liquidity beta of the growth complex",
       "ar": "الكريبتو يتحرك كبيتا السيولة لقطاع النمو"
@@ -123,22 +99,53 @@
         "spy",
         "iwm"
       ],
-      "state": "diverging",
+      "state": "confirming",
       "chain_strength": 1,
       "en": "Healthy advances carry small caps with the index",
       "ar": "الصعود الصحي يحمل الأسهم الصغيرة مع المؤشر"
+    },
+    {
+      "id": "yields-bonds",
+      "legs": [
+        "us10y",
+        "tlt"
+      ],
+      "state": "confirming",
+      "chain_strength": 1,
+      "en": "Rising yields mark down long-duration bonds",
+      "ar": "ارتفاع العوائد يخفض السندات طويلة الأمد"
     }
   ],
-  "weakening": [],
+  "diverges": [
+    {
+      "id": "vix-equities",
+      "legs": [
+        "vix",
+        "spy"
+      ],
+      "state": "diverging",
+      "chain_strength": 4,
+      "en": "Rising hedging demand pressures the equity tape",
+      "ar": "ارتفاع طلب التحوط يضغط على حركة الأسهم"
+    }
+  ],
+  "weakening": [
+    {
+      "track": "yield_pressure",
+      "score": 1,
+      "en": "Yield stress accumulation",
+      "ar": "تراكم ضغط العوائد"
+    }
+  ],
   "crowding": null,
   "preparing_for": [
     {
-      "name": "RBA Rate Decision",
-      "time": "2026-12-08T04:00:00.000Z"
+      "name": "SNB Rate Decision",
+      "time": "2026-12-10T07:00:00.000Z"
     },
     {
-      "name": "Germany CPI",
-      "time": "2026-12-08T07:00:00.000Z"
+      "name": "Initial Jobless Claims",
+      "time": "2026-12-10T13:30:00.000Z"
     }
   ],
   "underpriced": [
@@ -148,35 +155,24 @@
       "score": 5,
       "en": "accumulating liquidity stress (5/5) with no active alert — attention the tape is not currently paying.",
       "ar": "ضغط سيولة متراكم (5/5) دون تنبيه نشط — انتباه لا يوليه السوق حالياً."
-    },
-    {
-      "kind": "pressure",
-      "track": "concentration_pressure",
-      "score": 5,
-      "en": "persistent leadership concentration (5/5) with no active alert — attention the tape is not currently paying.",
-      "ar": "تركز قيادة مستمر (5/5) دون تنبيه نشط — انتباه لا يوليه السوق حالياً."
     }
   ],
   "narrative_en": [
-    "The regime picture moved: market fragility: building -> elevated; breadth state: mixed -> deteriorating; ai concentration risk: elevated -> contained.",
-    "Regime coherence 15/100 — cross-asset relationships are openly conflicted this session.",
-    "The DXY/GOLD link is not holding — a 3-session strain; that is where the tape's internal argument lives.",
-    "Quietly building beneath the surface: accumulating liquidity stress (5/5) with no active alert — attention the tape is not currently paying. Also: persistent leadership concentration (5/5) with no active alert — attention the tape is not currently paying.",
-    "The next scheduled resolution point is RBA Rate Decision."
+    "The regime picture moved: market fragility: elevated -> building; breadth state: deteriorating -> confirming; ai concentration risk: contained -> elevated.",
+    "Regime coherence 88/100 — the observed cross-asset tape is largely aligned.",
+    "The VIX/SPY link is not holding — a 4-session strain; that is where the tape's internal argument lives.",
+    "Quietly building beneath the surface: accumulating liquidity stress (5/5) with no active alert — attention the tape is not currently paying.",
+    "The next scheduled resolution point is SNB Rate Decision."
   ],
   "narrative_ar": [
     "صورة النظام تحركت عبر تحولات موثقة جديدة.",
-    "اتساق النظام 15/100 — العلاقات بين الأصول متضاربة بوضوح في هذه الجلسة.",
-    "رابط DXY/GOLD لا يصمد — إجهاد مستمر منذ 3 جلسات؛ وهناك يكمن الجدل الداخلي للسوق.",
-    "يتراكم بهدوء تحت السطح: ضغط سيولة متراكم (5/5) دون تنبيه نشط — انتباه لا يوليه السوق حالياً. وكذلك: تركز قيادة مستمر (5/5) دون تنبيه نشط — انتباه لا يوليه السوق حالياً.",
-    "نقطة الحسم المجدولة التالية هي RBA Rate Decision."
+    "اتساق النظام 88/100 — حركة الأصول المرصودة متوافقة إلى حد كبير.",
+    "رابط VIX/SPY لا يصمد — إجهاد مستمر منذ 4 جلسات؛ وهناك يكمن الجدل الداخلي للسوق.",
+    "يتراكم بهدوء تحت السطح: ضغط سيولة متراكم (5/5) دون تنبيه نشط — انتباه لا يوليه السوق حالياً.",
+    "نقطة الحسم المجدولة التالية هي SNB Rate Decision."
   ],
   "link_history": {
     "yields-growth": [
-      {
-        "date": "2026-11-20",
-        "state": "diverging"
-      },
       {
         "date": "2026-11-24",
         "state": "diverging"
@@ -211,15 +207,15 @@
       },
       {
         "date": "2026-12-08",
+        "state": "confirming"
+      },
+      {
+        "date": "2026-12-10",
         "state": "confirming"
       }
     ],
     "yields-dollar": [
       {
-        "date": "2026-11-20",
-        "state": "diverging"
-      },
-      {
         "date": "2026-11-24",
         "state": "confirming"
       },
@@ -253,15 +249,15 @@
       },
       {
         "date": "2026-12-08",
+        "state": "confirming"
+      },
+      {
+        "date": "2026-12-10",
         "state": "confirming"
       }
     ],
     "dollar-gold": [
       {
-        "date": "2026-11-20",
-        "state": "confirming"
-      },
-      {
         "date": "2026-11-24",
         "state": "diverging"
       },
@@ -296,13 +292,13 @@
       {
         "date": "2026-12-08",
         "state": "diverging"
+      },
+      {
+        "date": "2026-12-10",
+        "state": "confirming"
       }
     ],
     "vix-equities": [
-      {
-        "date": "2026-11-20",
-        "state": "confirming"
-      },
       {
         "date": "2026-11-24",
         "state": "confirming"
@@ -337,15 +333,15 @@
       },
       {
         "date": "2026-12-08",
+        "state": "diverging"
+      },
+      {
+        "date": "2026-12-10",
         "state": "diverging"
       }
     ],
     "ai-growth": [
       {
-        "date": "2026-11-20",
-        "state": "confirming"
-      },
-      {
         "date": "2026-11-24",
         "state": "confirming"
       },
@@ -380,14 +376,14 @@
       {
         "date": "2026-12-08",
         "state": "diverging"
+      },
+      {
+        "date": "2026-12-10",
+        "state": "confirming"
       }
     ],
     "liquidity-beta": [
       {
-        "date": "2026-11-20",
-        "state": "confirming"
-      },
-      {
         "date": "2026-11-24",
         "state": "confirming"
       },
@@ -422,14 +418,14 @@
       {
         "date": "2026-12-08",
         "state": "diverging"
+      },
+      {
+        "date": "2026-12-10",
+        "state": "confirming"
       }
     ],
     "breadth-link": [
       {
-        "date": "2026-11-20",
-        "state": "confirming"
-      },
-      {
         "date": "2026-11-24",
         "state": "diverging"
       },
@@ -464,14 +460,14 @@
       {
         "date": "2026-12-08",
         "state": "diverging"
+      },
+      {
+        "date": "2026-12-10",
+        "state": "confirming"
       }
     ],
     "yields-bonds": [
       {
-        "date": "2026-11-20",
-        "state": "confirming"
-      },
-      {
         "date": "2026-11-24",
         "state": "diverging"
       },
@@ -506,8 +502,12 @@
       {
         "date": "2026-12-08",
         "state": "diverging"
+      },
+      {
+        "date": "2026-12-10",
+        "state": "confirming"
       }
     ]
   },
-  "convergence_note": "Convergence — coherence 15/100 (conflicted); velocity accelerating; 2 confirming / 6 diverging links; 2 underpriced signal(s)."
+  "convergence_note": "Convergence — coherence 88/100 (coherent); velocity accelerating; 7 confirming / 1 diverging links; 1 underpriced signal(s)."
 }
