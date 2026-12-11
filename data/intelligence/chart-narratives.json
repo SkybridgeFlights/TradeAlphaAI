@@ -1,9 +1,56 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-10T04:00:25.239Z",
-  "run_date": "2026-12-10",
+  "updated_at": "2026-12-11T06:29:36.933Z",
+  "run_date": "2026-12-11",
   "verified": true,
   "selected": [
+    {
+      "id": "yields-growth",
+      "kind": "cross-asset",
+      "visual_type": "cross-asset-comparison",
+      "symbols": [
+        "TVC:US10Y",
+        "NASDAQ:QQQ"
+      ],
+      "title_en": "Yields vs growth equities",
+      "title_ar": "العوائد مقابل أسهم النمو",
+      "reading_en": "Rising yield pressure against long-duration growth — the US10Y/QQQ relationship is not holding this session, which is where the structural argument lives.",
+      "reading_ar": "ضغط العوائد مقابل أسهم النمو طويلة الأمد — علاقة US10Y/QQQ لا تصمد في هذه الجلسة، وهناك يكمن الجدل الهيكلي.",
+      "score": 56,
+      "evidence": [
+        "causal:yields-growth diverging ×1"
+      ],
+      "annotations": [
+        {
+          "type": "divergence-highlight",
+          "severity": "elevated",
+          "label_en": "Divergence — US10Y/QQQ not confirming",
+          "label_ar": "انفصال — US10Y/QQQ لا يؤكد",
+          "evidence": [
+            "convergence:diverges:yields-growth:chain=1"
+          ]
+        },
+        {
+          "type": "transition-label",
+          "severity": "elevated",
+          "label_en": "Regime shift — duration pressure relaxing → neutral",
+          "label_ar": "تحوّل النظام — duration pressure: relaxing ← neutral",
+          "evidence": [
+            "cognition:timeline:duration_pressure:relaxing->neutral:2026-12-11"
+          ]
+        },
+        {
+          "type": "catalyst-zone",
+          "severity": "info",
+          "label_en": "Catalyst window — Canada CPI (2026-12-15)",
+          "label_ar": "نافذة محفز — Canada CPI (2026-12-15)",
+          "evidence": [
+            "pulse:catalyst:Canada CPI:2026-12-15"
+          ]
+        }
+      ],
+      "attribution": "Chart: TradingView · Quotes: sourced market providers"
+    },
     {
       "id": "liquidity-beta",
       "kind": "liquidity",
@@ -42,10 +89,10 @@
         {
           "type": "catalyst-zone",
           "severity": "info",
-          "label_en": "Catalyst window — SNB Rate Decision (2026-12-10)",
-          "label_ar": "نافذة محفز — SNB Rate Decision (2026-12-10)",
+          "label_en": "Catalyst window — Canada CPI (2026-12-15)",
+          "label_ar": "نافذة محفز — Canada CPI (2026-12-15)",
           "evidence": [
-            "pulse:catalyst:SNB Rate Decision:2026-12-10"
+            "pulse:catalyst:Canada CPI:2026-12-15"
           ]
         }
       ],
