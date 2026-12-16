@@ -1,25 +1,25 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-15T10:42:09.719Z",
-  "run_date": "2026-12-15",
+  "updated_at": "2026-12-16T06:25:37.411Z",
+  "run_date": "2026-12-16",
   "verified": true,
   "sessions_tracked": 40,
   "regime_shifts": [
     {
       "dimension": "risk_state",
-      "state": "neutral",
+      "state": "risk-off",
       "phase": "emerging",
       "sessions_in_state": 1,
       "from": {
-        "state": "risk-off",
-        "date": "2026-12-11"
+        "state": "neutral",
+        "date": "2026-12-15"
       }
     },
     {
       "dimension": "volatility_regime",
       "state": "elevated",
       "phase": "extended",
-      "sessions_in_state": 5,
+      "sessions_in_state": 6,
       "from": {
         "state": "normal",
         "date": "2026-12-03"
@@ -27,39 +27,39 @@
     },
     {
       "dimension": "dollar_pressure",
-      "state": "stable",
+      "state": "firming",
       "phase": "emerging",
       "sessions_in_state": 1,
       "from": {
-        "state": "firming",
-        "date": "2026-12-11"
+        "state": "stable",
+        "date": "2026-12-15"
       }
     },
     {
       "dimension": "duration_pressure",
-      "state": "relaxing",
+      "state": "neutral",
       "phase": "emerging",
       "sessions_in_state": 1,
       "from": {
-        "state": "neutral",
-        "date": "2026-12-11"
+        "state": "relaxing",
+        "date": "2026-12-15"
       }
     },
     {
       "dimension": "momentum_concentration",
-      "state": "balanced",
-      "phase": "established",
-      "sessions_in_state": 3,
+      "state": "narrow-megacap",
+      "phase": "emerging",
+      "sessions_in_state": 1,
       "from": {
-        "state": "narrow-megacap",
-        "date": "2026-12-08"
+        "state": "balanced",
+        "date": "2026-12-15"
       }
     },
     {
       "dimension": "ai_concentration_risk",
       "state": "elevated",
-      "phase": "emerging",
-      "sessions_in_state": 1,
+      "phase": "strengthening",
+      "sessions_in_state": 2,
       "from": {
         "state": "contained",
         "date": "2026-12-11"
@@ -68,8 +68,8 @@
     {
       "dimension": "breadth_state",
       "state": "mixed",
-      "phase": "strengthening",
-      "sessions_in_state": 2,
+      "phase": "established",
+      "sessions_in_state": 3,
       "from": {
         "state": "confirming",
         "date": "2026-12-10"
@@ -98,23 +98,30 @@
     },
     {
       "dimension": "market_fragility",
-      "state": "building",
-      "phase": "established",
-      "sessions_in_state": 3,
+      "state": "elevated",
+      "phase": "emerging",
+      "sessions_in_state": 1,
       "from": {
-        "state": "elevated",
-        "date": "2026-12-08"
+        "state": "building",
+        "date": "2026-12-15"
       }
     }
   ],
   "memory_observations": [
     {
       "kind": "streak",
-      "dimension": "market_fragility",
-      "state": "building",
-      "sessions": 3,
-      "en": "Market fragility signals build for a third straight session across volatility, breadth, and concentration inputs.",
-      "ar": "إشارات هشاشة السوق تتراكم للجلسة الثالثة على التوالي عبر مدخلات التقلب والاتساع والتركز."
+      "dimension": "ai_concentration_risk",
+      "state": "elevated",
+      "sessions": 2,
+      "en": "AI concentration risk holds elevated for a second straight session — crowding pressure is building, not resetting.",
+      "ar": "مخاطر تركز الذكاء الاصطناعي تبقى مرتفعة للجلسة الثانية على التوالي — ضغط الازدحام يتراكم ولا يتبدد."
+    },
+    {
+      "kind": "divergence",
+      "flag": "gold-vs-dollar",
+      "sessions": 1,
+      "en": "Gold is rising against a firming dollar this session — an unusual co-move worth respecting.",
+      "ar": "الذهب يرتفع رغم تقوّي الدولار في هذه الجلسة — تحرك متزامن غير معتاد يستحق الانتباه."
     }
   ],
   "causal_links": [
@@ -129,8 +136,8 @@
       "ar": "ارتفاع العوائد يضغط على أسهم النمو طويلة الأمد",
       "state": "diverging",
       "evidence": {
-        "us10y": -2.8976818545163785,
-        "qqq": -1.3691
+        "us10y": -1.9850111403686421,
+        "qqq": -0.8341
       }
     },
     {
@@ -144,8 +151,8 @@
       "ar": "دعم العوائد يقوّي الدولار عادة",
       "state": "diverging",
       "evidence": {
-        "us10y": -2.8976818545163785,
-        "dxy": 0.27917100406927386
+        "us10y": -1.9850111403686421,
+        "dxy": 0.4767320633115345
       }
     },
     {
@@ -157,10 +164,10 @@
       "expected": "inverse",
       "en": "A firming dollar typically pressures gold",
       "ar": "تقوّي الدولار يضغط على الذهب عادة",
-      "state": "confirming",
+      "state": "diverging",
       "evidence": {
-        "dxy": 0.27917100406927386,
-        "gold": -1.5934
+        "dxy": 0.4767320633115345,
+        "gold": 1.1242
       }
     },
     {
@@ -174,8 +181,8 @@
       "ar": "ارتفاع طلب التحوط يضغط على حركة الأسهم",
       "state": "confirming",
       "evidence": {
-        "vix": 15.243608297153886,
-        "spy": -1.1144
+        "vix": 22.5277375783888,
+        "spy": -1.2704
       }
     },
     {
@@ -189,8 +196,8 @@
       "ar": "قيادة الذكاء الاصطناعي تحرك قطاع النمو",
       "state": "confirming",
       "evidence": {
-        "nvda": -3.0659,
-        "qqq": -1.3691
+        "nvda": -3.5593,
+        "qqq": -0.8341
       }
     },
     {
@@ -202,10 +209,10 @@
       "expected": "direct",
       "en": "Crypto trades as the liquidity beta of the growth complex",
       "ar": "الكريبتو يتحرك كبيتا السيولة لقطاع النمو",
-      "state": "confirming",
+      "state": "diverging",
       "evidence": {
-        "btc": -3.2706,
-        "qqq": -1.3691
+        "btc": 0.87,
+        "qqq": -0.8341
       }
     },
     {
@@ -219,8 +226,8 @@
       "ar": "الصعود الصحي يحمل الأسهم الصغيرة مع المؤشر",
       "state": "confirming",
       "evidence": {
-        "spy": -1.1144,
-        "iwm": -0.8851
+        "spy": -1.2704,
+        "iwm": -1.6672
       }
     },
     {
@@ -232,31 +239,22 @@
       "expected": "inverse",
       "en": "Rising yields mark down long-duration bonds",
       "ar": "ارتفاع العوائد يخفض السندات طويلة الأمد",
-      "state": "confirming",
+      "state": "neutral",
       "evidence": {
-        "us10y": -2.8976818545163785,
-        "tlt": 0.6848
+        "us10y": -1.9850111403686421,
+        "tlt": -0.0121
       }
     }
   ],
   "signals": {
     "confirmation": [
       {
-        "source": "causal:dollar-gold",
-        "en": "A firming dollar typically pressures gold",
-        "ar": "تقوّي الدولار يضغط على الذهب عادة",
-        "evidence": {
-          "dxy": 0.27917100406927386,
-          "gold": -1.5934
-        }
-      },
-      {
         "source": "causal:vix-equities",
         "en": "Rising hedging demand pressures the equity tape",
         "ar": "ارتفاع طلب التحوط يضغط على حركة الأسهم",
         "evidence": {
-          "vix": 15.243608297153886,
-          "spy": -1.1144
+          "vix": 22.5277375783888,
+          "spy": -1.2704
         }
       },
       {
@@ -264,8 +262,17 @@
         "en": "AI leadership drives the growth complex",
         "ar": "قيادة الذكاء الاصطناعي تحرك قطاع النمو",
         "evidence": {
-          "nvda": -3.0659,
-          "qqq": -1.3691
+          "nvda": -3.5593,
+          "qqq": -0.8341
+        }
+      },
+      {
+        "source": "causal:breadth-link",
+        "en": "Healthy advances carry small caps with the index",
+        "ar": "الصعود الصحي يحمل الأسهم الصغيرة مع المؤشر",
+        "evidence": {
+          "spy": -1.2704,
+          "iwm": -1.6672
         }
       }
     ],
@@ -275,8 +282,8 @@
         "en": "Divergence on the us10y/qqq link — the usual relationship is not holding this session.",
         "ar": "انفصال في علاقة us10y/qqq — العلاقة المعتادة لا تصمد في هذه الجلسة.",
         "evidence": {
-          "us10y": -2.8976818545163785,
-          "qqq": -1.3691
+          "us10y": -1.9850111403686421,
+          "qqq": -0.8341
         }
       },
       {
@@ -284,15 +291,24 @@
         "en": "Divergence on the us10y/dxy link — the usual relationship is not holding this session.",
         "ar": "انفصال في علاقة us10y/dxy — العلاقة المعتادة لا تصمد في هذه الجلسة.",
         "evidence": {
-          "us10y": -2.8976818545163785,
-          "dxy": 0.27917100406927386
+          "us10y": -1.9850111403686421,
+          "dxy": 0.4767320633115345
+        }
+      },
+      {
+        "source": "causal:dollar-gold",
+        "en": "Divergence on the dxy/gold link — the usual relationship is not holding this session.",
+        "ar": "انفصال في علاقة dxy/gold — العلاقة المعتادة لا تصمد في هذه الجلسة.",
+        "evidence": {
+          "dxy": 0.4767320633115345,
+          "gold": 1.1242
         }
       }
     ],
     "fragility": [
       {
         "source": "market_fragility",
-        "en": "Fragility composite reads building on verified volatility, breadth, and concentration inputs.",
+        "en": "Fragility composite reads elevated on verified volatility, breadth, and concentration inputs.",
         "ar": "مؤشر الهشاشة المركّب يتصاعد استناداً إلى مدخلات موثقة للتقلب والاتساع والتركز."
       }
     ],
@@ -301,75 +317,75 @@
     "speculative": [
       {
         "source": "nvda_move",
-        "en": "An outsized sourced AI-leadership move (-3.07%) marks active speculative positioning.",
-        "ar": "تحرك موثق كبير في قيادة الذكاء الاصطناعي (-3.07%) يعكس تمركزاً مضاربياً نشطاً.",
+        "en": "An outsized sourced AI-leadership move (-3.56%) marks active speculative positioning.",
+        "ar": "تحرك موثق كبير في قيادة الذكاء الاصطناعي (-3.56%) يعكس تمركزاً مضاربياً نشطاً.",
         "evidence": {
-          "nvda": -3.0659
+          "nvda": -3.5593
         }
       }
     ]
   },
   "alerts": [
     {
-      "id": "positioning-crowding-2026-12-15",
-      "type": "positioning-crowding",
-      "severity": "watch",
-      "date": "2026-12-15",
-      "headline_en": "AI positioning crowding — concentration risk moved to elevated.",
-      "headline_ar": "ازدحام تمركزات الذكاء الاصطناعي — انتقلت مخاطر التركز إلى الارتفاع.",
+      "id": "risk-escalation-2026-12-16",
+      "type": "risk-escalation",
+      "severity": "high",
+      "date": "2026-12-16",
+      "headline_en": "Risk escalation — the fragility composite moved to elevated on stacked verified stress inputs.",
+      "headline_ar": "تصعيد المخاطر — انتقل مؤشر الهشاشة المركب إلى الارتفاع مع تراكم مدخلات ضغط موثقة.",
       "derived_from": [
         {
-          "dimension": "ai_concentration_risk",
-          "from": "contained",
+          "dimension": "market_fragility",
+          "from": "building",
           "to": "elevated",
-          "date": "2026-12-15"
+          "date": "2026-12-16"
         }
       ]
     }
   ],
   "timeline_tail": [
     {
+      "date": "2026-12-16",
+      "dimension": "market_fragility",
+      "from": "building",
+      "to": "elevated",
+      "note": "market fragility: building -> elevated"
+    },
+    {
+      "date": "2026-12-16",
+      "dimension": "momentum_concentration",
+      "from": "balanced",
+      "to": "narrow-megacap",
+      "note": "momentum concentration: balanced -> narrow-megacap"
+    },
+    {
+      "date": "2026-12-16",
+      "dimension": "duration_pressure",
+      "from": "relaxing",
+      "to": "neutral",
+      "note": "duration pressure: relaxing -> neutral"
+    },
+    {
+      "date": "2026-12-16",
+      "dimension": "dollar_pressure",
+      "from": "stable",
+      "to": "firming",
+      "note": "dollar pressure: stable -> firming"
+    },
+    {
+      "date": "2026-12-16",
+      "dimension": "risk_state",
+      "from": "neutral",
+      "to": "risk-off",
+      "note": "risk state: neutral -> risk-off"
+    },
+    {
       "date": "2026-12-15",
       "dimension": "ai_concentration_risk",
       "from": "contained",
       "to": "elevated",
       "note": "ai concentration risk: contained -> elevated"
-    },
-    {
-      "date": "2026-12-15",
-      "dimension": "duration_pressure",
-      "from": "neutral",
-      "to": "relaxing",
-      "note": "duration pressure: neutral -> relaxing"
-    },
-    {
-      "date": "2026-12-15",
-      "dimension": "dollar_pressure",
-      "from": "firming",
-      "to": "stable",
-      "note": "dollar pressure: firming -> stable"
-    },
-    {
-      "date": "2026-12-15",
-      "dimension": "risk_state",
-      "from": "risk-off",
-      "to": "neutral",
-      "note": "risk state: risk-off -> neutral"
-    },
-    {
-      "date": "2026-12-11",
-      "dimension": "breadth_state",
-      "from": "confirming",
-      "to": "mixed",
-      "note": "breadth state: confirming -> mixed"
-    },
-    {
-      "date": "2026-12-11",
-      "dimension": "ai_concentration_risk",
-      "from": "elevated",
-      "to": "contained",
-      "note": "ai concentration risk: elevated -> contained"
     }
   ],
-  "cognition_note": "Cognition state — 9/11 dimensions verified; 1 alert(s); 1 cross-session observation(s); 60 timeline event(s)."
+  "cognition_note": "Cognition state — 9/11 dimensions verified; 1 alert(s); 2 cross-session observation(s); 60 timeline event(s)."
 }
