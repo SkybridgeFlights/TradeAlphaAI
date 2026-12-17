@@ -1,43 +1,54 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-16T06:25:37.457Z",
-  "run_date": "2026-12-16",
+  "updated_at": "2026-12-17T18:16:56.394Z",
+  "run_date": "2026-12-17",
   "verified": true,
   "coherence": {
-    "score": 44,
-    "band": "conflicted",
+    "score": 70,
+    "band": "coherent",
     "observed_links": 8,
-    "en": "Regime coherence 44/100 — cross-asset relationships are openly conflicted this session.",
-    "ar": "اتساق النظام 44/100 — العلاقات بين الأصول متضاربة بوضوح في هذه الجلسة."
+    "en": "Regime coherence 70/100 — the observed cross-asset tape is largely aligned.",
+    "ar": "اتساق النظام 70/100 — حركة الأصول المرصودة متوافقة إلى حد كبير."
   },
   "transition_velocity": {
-    "events_5d": 14,
+    "events_5d": 13,
     "band": "accelerating"
   },
   "what_changed": [
     {
-      "date": "2026-12-16",
-      "dimension": "market_fragility",
-      "from": "building",
-      "to": "elevated",
-      "note": "market fragility: building -> elevated"
+      "date": "2026-12-17",
+      "dimension": "breadth_state",
+      "from": "mixed",
+      "to": "confirming",
+      "note": "breadth state: mixed -> confirming"
     },
     {
-      "date": "2026-12-16",
-      "dimension": "momentum_concentration",
-      "from": "balanced",
-      "to": "narrow-megacap",
-      "note": "momentum concentration: balanced -> narrow-megacap"
-    },
-    {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "dimension": "duration_pressure",
-      "from": "relaxing",
-      "to": "neutral",
-      "note": "duration pressure: relaxing -> neutral"
+      "from": "neutral",
+      "to": "building",
+      "note": "duration pressure: neutral -> building"
+    },
+    {
+      "date": "2026-12-17",
+      "dimension": "dollar_pressure",
+      "from": "firming",
+      "to": "stable",
+      "note": "dollar pressure: firming -> stable"
     }
   ],
   "confirms": [
+    {
+      "id": "yields-dollar",
+      "legs": [
+        "us10y",
+        "dxy"
+      ],
+      "state": "confirming",
+      "chain_strength": 1,
+      "en": "Yield support typically firms the dollar",
+      "ar": "دعم العوائد يقوّي الدولار عادة"
+    },
     {
       "id": "vix-equities",
       "legs": [
@@ -45,7 +56,7 @@
         "spy"
       ],
       "state": "confirming",
-      "chain_strength": 3,
+      "chain_strength": 4,
       "en": "Rising hedging demand pressures the equity tape",
       "ar": "ارتفاع طلب التحوط يضغط على حركة الأسهم"
     },
@@ -56,9 +67,20 @@
         "qqq"
       ],
       "state": "confirming",
-      "chain_strength": 4,
+      "chain_strength": 5,
       "en": "AI leadership drives the growth complex",
       "ar": "قيادة الذكاء الاصطناعي تحرك قطاع النمو"
+    },
+    {
+      "id": "liquidity-beta",
+      "legs": [
+        "btc",
+        "qqq"
+      ],
+      "state": "confirming",
+      "chain_strength": 1,
+      "en": "Crypto trades as the liquidity beta of the growth complex",
+      "ar": "الكريبتو يتحرك كبيتا السيولة لقطاع النمو"
     },
     {
       "id": "breadth-link",
@@ -67,9 +89,20 @@
         "iwm"
       ],
       "state": "confirming",
-      "chain_strength": 4,
+      "chain_strength": 5,
       "en": "Healthy advances carry small caps with the index",
       "ar": "الصعود الصحي يحمل الأسهم الصغيرة مع المؤشر"
+    },
+    {
+      "id": "yields-bonds",
+      "legs": [
+        "us10y",
+        "tlt"
+      ],
+      "state": "confirming",
+      "chain_strength": 1,
+      "en": "Rising yields mark down long-duration bonds",
+      "ar": "ارتفاع العوائد يخفض السندات طويلة الأمد"
     }
   ],
   "diverges": [
@@ -80,20 +113,9 @@
         "qqq"
       ],
       "state": "diverging",
-      "chain_strength": 3,
+      "chain_strength": 4,
       "en": "Rising yields pressure long-duration growth equities",
       "ar": "ارتفاع العوائد يضغط على أسهم النمو طويلة الأمد"
-    },
-    {
-      "id": "yields-dollar",
-      "legs": [
-        "us10y",
-        "dxy"
-      ],
-      "state": "diverging",
-      "chain_strength": 3,
-      "en": "Yield support typically firms the dollar",
-      "ar": "دعم العوائد يقوّي الدولار عادة"
     },
     {
       "id": "dollar-gold",
@@ -102,32 +124,24 @@
         "gold"
       ],
       "state": "diverging",
-      "chain_strength": 1,
+      "chain_strength": 2,
       "en": "A firming dollar typically pressures gold",
       "ar": "تقوّي الدولار يضغط على الذهب عادة"
-    },
-    {
-      "id": "liquidity-beta",
-      "legs": [
-        "btc",
-        "qqq"
-      ],
-      "state": "diverging",
-      "chain_strength": 1,
-      "en": "Crypto trades as the liquidity beta of the growth complex",
-      "ar": "الكريبتو يتحرك كبيتا السيولة لقطاع النمو"
     }
   ],
   "weakening": [],
-  "crowding": null,
+  "crowding": {
+    "en": "Positioning is crowded — leadership, concentration, and speculative appetite are stacked on the same trade.",
+    "ar": "التمركزات مزدحمة — القيادة والتركز وشهية المضاربة متراكمة على الصفقة نفسها."
+  },
   "preparing_for": [
     {
-      "name": "United Kingdom CPI",
-      "time": "2026-12-16T07:00:00.000Z"
+      "name": "SNB Rate Decision",
+      "time": "2026-12-17T07:30:00.000Z"
     },
     {
-      "name": "Retail Sales",
-      "time": "2026-12-16T13:30:00.000Z"
+      "name": "Eurozone CPI",
+      "time": "2026-12-17T10:00:00.000Z"
     }
   ],
   "underpriced": [
@@ -147,25 +161,21 @@
     }
   ],
   "narrative_en": [
-    "The regime picture moved: market fragility: building -> elevated; momentum concentration: balanced -> narrow-megacap; duration pressure: relaxing -> neutral.",
-    "Regime coherence 44/100 — cross-asset relationships are openly conflicted this session.",
-    "The US10Y/QQQ link is not holding — a 3-session strain; that is where the tape's internal argument lives.",
-    "Quietly building beneath the surface: accumulating liquidity stress (5/5) with no active alert — attention the tape is not currently paying. Also: persistent leadership concentration (5/5) with no active alert — attention the tape is not currently paying.",
-    "The next scheduled resolution point is United Kingdom CPI."
+    "The regime picture moved: breadth state: mixed -> confirming; duration pressure: neutral -> building; dollar pressure: firming -> stable.",
+    "Regime coherence 70/100 — the observed cross-asset tape is largely aligned.",
+    "The US10Y/QQQ link is not holding — a 4-session strain; that is where the tape's internal argument lives.",
+    "Positioning is crowded — leadership, concentration, and speculative appetite are stacked on the same trade.",
+    "Quietly building beneath the surface: accumulating liquidity stress (5/5) with no active alert — attention the tape is not currently paying. Also: persistent leadership concentration (5/5) with no active alert — attention the tape is not currently paying."
   ],
   "narrative_ar": [
     "صورة النظام تحركت عبر تحولات موثقة جديدة.",
-    "اتساق النظام 44/100 — العلاقات بين الأصول متضاربة بوضوح في هذه الجلسة.",
-    "رابط US10Y/QQQ لا يصمد — إجهاد مستمر منذ 3 جلسات؛ وهناك يكمن الجدل الداخلي للسوق.",
-    "يتراكم بهدوء تحت السطح: ضغط سيولة متراكم (5/5) دون تنبيه نشط — انتباه لا يوليه السوق حالياً. وكذلك: تركز قيادة مستمر (5/5) دون تنبيه نشط — انتباه لا يوليه السوق حالياً.",
-    "نقطة الحسم المجدولة التالية هي United Kingdom CPI."
+    "اتساق النظام 70/100 — حركة الأصول المرصودة متوافقة إلى حد كبير.",
+    "رابط US10Y/QQQ لا يصمد — إجهاد مستمر منذ 4 جلسات؛ وهناك يكمن الجدل الداخلي للسوق.",
+    "التمركزات مزدحمة — القيادة والتركز وشهية المضاربة متراكمة على الصفقة نفسها.",
+    "يتراكم بهدوء تحت السطح: ضغط سيولة متراكم (5/5) دون تنبيه نشط — انتباه لا يوليه السوق حالياً. وكذلك: تركز قيادة مستمر (5/5) دون تنبيه نشط — انتباه لا يوليه السوق حالياً."
   ],
   "link_history": {
     "yields-growth": [
-      {
-        "date": "2026-11-27",
-        "state": "diverging"
-      },
       {
         "date": "2026-12-01",
         "state": "diverging"
@@ -200,15 +210,15 @@
       },
       {
         "date": "2026-12-16",
+        "state": "diverging"
+      },
+      {
+        "date": "2026-12-17",
         "state": "diverging"
       }
     ],
     "yields-dollar": [
       {
-        "date": "2026-11-27",
-        "state": "diverging"
-      },
-      {
         "date": "2026-12-01",
         "state": "confirming"
       },
@@ -243,14 +253,14 @@
       {
         "date": "2026-12-16",
         "state": "diverging"
+      },
+      {
+        "date": "2026-12-17",
+        "state": "confirming"
       }
     ],
     "dollar-gold": [
       {
-        "date": "2026-11-27",
-        "state": "confirming"
-      },
-      {
         "date": "2026-12-01",
         "state": "confirming"
       },
@@ -284,15 +294,15 @@
       },
       {
         "date": "2026-12-16",
+        "state": "diverging"
+      },
+      {
+        "date": "2026-12-17",
         "state": "diverging"
       }
     ],
     "vix-equities": [
       {
-        "date": "2026-11-27",
-        "state": "confirming"
-      },
-      {
         "date": "2026-12-01",
         "state": "confirming"
       },
@@ -326,15 +336,15 @@
       },
       {
         "date": "2026-12-16",
+        "state": "confirming"
+      },
+      {
+        "date": "2026-12-17",
         "state": "confirming"
       }
     ],
     "ai-growth": [
       {
-        "date": "2026-11-27",
-        "state": "confirming"
-      },
-      {
         "date": "2026-12-01",
         "state": "confirming"
       },
@@ -368,15 +378,15 @@
       },
       {
         "date": "2026-12-16",
+        "state": "confirming"
+      },
+      {
+        "date": "2026-12-17",
         "state": "confirming"
       }
     ],
     "liquidity-beta": [
       {
-        "date": "2026-11-27",
-        "state": "diverging"
-      },
-      {
         "date": "2026-12-01",
         "state": "confirming"
       },
@@ -411,14 +421,14 @@
       {
         "date": "2026-12-16",
         "state": "diverging"
+      },
+      {
+        "date": "2026-12-17",
+        "state": "confirming"
       }
     ],
     "breadth-link": [
       {
-        "date": "2026-11-27",
-        "state": "confirming"
-      },
-      {
         "date": "2026-12-01",
         "state": "diverging"
       },
@@ -453,13 +463,13 @@
       {
         "date": "2026-12-16",
         "state": "confirming"
+      },
+      {
+        "date": "2026-12-17",
+        "state": "confirming"
       }
     ],
     "yields-bonds": [
-      {
-        "date": "2026-11-27",
-        "state": "confirming"
-      },
       {
         "date": "2026-12-01",
         "state": "diverging"
@@ -495,8 +505,12 @@
       {
         "date": "2026-12-16",
         "state": "neutral"
+      },
+      {
+        "date": "2026-12-17",
+        "state": "confirming"
       }
     ]
   },
-  "convergence_note": "Convergence — coherence 44/100 (conflicted); velocity accelerating; 3 confirming / 4 diverging links; 2 underpriced signal(s)."
+  "convergence_note": "Convergence — coherence 70/100 (coherent); velocity accelerating; 6 confirming / 2 diverging links; 2 underpriced signal(s)."
 }

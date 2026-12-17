@@ -1,17 +1,28 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-16T06:25:37.438Z",
-  "run_date": "2026-12-16",
+  "updated_at": "2026-12-17T18:16:56.361Z",
+  "run_date": "2026-12-17",
   "verified": true,
   "conviction": {
-    "state": "deteriorating-confirmation",
+    "state": "crowded-positioning",
     "regime_confidence": "high",
-    "confirmations": 3,
-    "contradictions": 4,
-    "en": "Confirmation is deteriorating — 4 structural contradiction signal(s) against 3 confirmation(s).",
-    "ar": "التأكيد يتدهور — 4 إشارات تناقض هيكلي مقابل 3 إشارات تأكيد."
+    "confirmations": 7,
+    "contradictions": 3,
+    "en": "Positioning is crowded — leadership, concentration, and speculative appetite are stacked on the same trade.",
+    "ar": "التمركزات مزدحمة — القيادة والتركز وشهية المضاربة متراكمة على الصفقة نفسها."
   },
-  "contradictions": [],
+  "contradictions": [
+    {
+      "id": "gold-vs-yields",
+      "sessions": 1,
+      "escalated": false,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "active_today": true,
+      "en": "Gold strength holding against building yield pressure.",
+      "ar": "قوة الذهب تصمد رغم ضغط العوائد المتصاعد."
+    }
+  ],
   "structure": {
     "class": "stable-structure",
     "en": "Stable structure — no fragility pattern dominates the verified picture.",
@@ -41,9 +52,9 @@
         "ar": "ضغط التناوب الدفاعي"
       },
       "speculative_pressure": {
-        "score": 0,
+        "score": 1,
         "base_score": 0,
-        "state": "dormant",
+        "state": "accumulating",
         "en": "Speculative appetite buildup",
         "ar": "تراكم شهية المضاربة"
       },
@@ -55,9 +66,9 @@
         "ar": "كثافة تركز الزخم"
       },
       "yield_pressure": {
-        "score": 0,
+        "score": 1,
         "base_score": 0,
-        "state": "dormant",
+        "state": "accumulating",
         "en": "Yield stress accumulation",
         "ar": "تراكم ضغط العوائد"
       }
@@ -72,8 +83,8 @@
     {
       "id": "base-case",
       "status": "primary",
-      "en": "Base case — stable structure with deteriorating confirmation; continuation requires breadth to hold and contradictions to stay contained.",
-      "ar": "الحالة الأساسية — بنية مستقرة مع التأكيد يتدهور؛ تتطلب الاستمرارية صمود الاتساع واحتواء التناقضات.",
+      "en": "Base case — stable structure with crowded positioning; continuation requires breadth to hold and contradictions to stay contained.",
+      "ar": "الحالة الأساسية — بنية مستقرة مع التمركزات مزدحمة؛ تتطلب الاستمرارية صمود الاتساع واحتواء التناقضات.",
       "derived_from": [
         "structure",
         "conviction"
@@ -91,7 +102,7 @@
     },
     {
       "id": "fragile-upside",
-      "status": "dormant",
+      "status": "active",
       "en": "Fragile upside — the index can extend while participation thins; deteriorating breadth alongside new highs would confirm this path, broadening would invalidate it.",
       "ar": "صعود هش — يمكن للمؤشر أن يمتد بينما تضيق المشاركة؛ تدهور الاتساع مع قمم جديدة يؤكد هذا المسار، واتساع المشاركة يبطله.",
       "derived_from": [
@@ -122,8 +133,8 @@
     {
       "id": "invalidation-path",
       "status": "monitor",
-      "en": "Invalidation path — the base case breaks if breadth deterioration extends further while volatility leaves its current regime; that combination overrides every continuation scenario.",
-      "ar": "مسار الإبطال — تنكسر الحالة الأساسية إذا امتد تدهور الاتساع أكثر مع خروج التقلب من نظامه الحالي؛ هذا المزيج يلغي كل سيناريوهات الاستمرار.",
+      "en": "Invalidation path — the base case breaks if breadth flips to deterioration while volatility leaves its current regime; that combination overrides every continuation scenario.",
+      "ar": "مسار الإبطال — تنكسر الحالة الأساسية إذا انقلب الاتساع إلى التدهور مع خروج التقلب من نظامه الحالي؛ هذا المزيج يلغي كل سيناريوهات الاستمرار.",
       "derived_from": [
         "breadth_state",
         "volatility_regime"
@@ -132,18 +143,18 @@
     {
       "id": "catalyst-dependency",
       "status": "monitor",
-      "en": "Catalyst dependency — United Kingdom CPI is the next scheduled event capable of resolving the current contradictions; positioning ahead of it shapes the tape.",
-      "ar": "اعتماد على المحفز — United Kingdom CPI هو الحدث المجدول التالي القادر على حسم التناقضات الحالية؛ والتمركز قبله يشكّل حركة السوق.",
+      "en": "Catalyst dependency — SNB Rate Decision is the next scheduled event capable of resolving the current contradictions; positioning ahead of it shapes the tape.",
+      "ar": "اعتماد على المحفز — SNB Rate Decision هو الحدث المجدول التالي القادر على حسم التناقضات الحالية؛ والتمركز قبله يشكّل حركة السوق.",
       "derived_from": [
         "calendar"
       ],
-      "catalyst": "United Kingdom CPI"
+      "catalyst": "SNB Rate Decision"
     }
   ],
   "desk_focus": {
-    "focus": "pressure",
-    "reason_en": "multiple pressure tracks elevated",
-    "reason_ar": "مسارات ضغط متعددة مرتفعة"
+    "focus": "concentration",
+    "reason_en": "crowded positioning",
+    "reason_ar": "تمركزات مزدحمة"
   },
-  "macro_note": "Macro cognition — conviction: deteriorating-confirmation; structure: stable-structure; contradictions active: 0 (0 escalated); elevated pressure tracks: 2."
+  "macro_note": "Macro cognition — conviction: crowded-positioning; structure: stable-structure; contradictions active: 1 (0 escalated); elevated pressure tracks: 2."
 }
