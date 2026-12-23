@@ -1,14 +1,14 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-23T19:30:42.398Z",
+  "updated_at": "2026-12-23T23:49:48.371Z",
   "run_date": "2026-12-23",
   "verified": true,
   "coherence": {
-    "score": 75,
-    "band": "coherent",
+    "score": 56,
+    "band": "tense",
     "observed_links": 8,
-    "en": "Regime coherence 75/100 — the observed cross-asset tape is largely aligned.",
-    "ar": "اتساق النظام 75/100 — حركة الأصول المرصودة متوافقة إلى حد كبير."
+    "en": "Regime coherence 56/100 — the tape is internally tense; confirmations and divergences are competing.",
+    "ar": "اتساق النظام 56/100 — السوق مشدود داخلياً؛ التأكيدات والانفصالات تتنافس."
   },
   "transition_velocity": {
     "events_5d": 13,
@@ -72,17 +72,6 @@
       "ar": "قيادة الذكاء الاصطناعي تحرك قطاع النمو"
     },
     {
-      "id": "liquidity-beta",
-      "legs": [
-        "btc",
-        "qqq"
-      ],
-      "state": "confirming",
-      "chain_strength": 1,
-      "en": "Crypto trades as the liquidity beta of the growth complex",
-      "ar": "الكريبتو يتحرك كبيتا السيولة لقطاع النمو"
-    },
-    {
       "id": "breadth-link",
       "legs": [
         "spy",
@@ -92,20 +81,20 @@
       "chain_strength": 8,
       "en": "Healthy advances carry small caps with the index",
       "ar": "الصعود الصحي يحمل الأسهم الصغيرة مع المؤشر"
-    },
-    {
-      "id": "yields-bonds",
-      "legs": [
-        "us10y",
-        "tlt"
-      ],
-      "state": "confirming",
-      "chain_strength": 4,
-      "en": "Rising yields mark down long-duration bonds",
-      "ar": "ارتفاع العوائد يخفض السندات طويلة الأمد"
     }
   ],
   "diverges": [
+    {
+      "id": "liquidity-beta",
+      "legs": [
+        "btc",
+        "qqq"
+      ],
+      "state": "diverging",
+      "chain_strength": 3,
+      "en": "Crypto trades as the liquidity beta of the growth complex",
+      "ar": "الكريبتو يتحرك كبيتا السيولة لقطاع النمو"
+    },
     {
       "id": "yields-growth",
       "legs": [
@@ -159,15 +148,15 @@
   ],
   "narrative_en": [
     "The regime picture moved: breadth state: mixed -> confirming; risk state: neutral -> risk-on; breadth state: confirming -> mixed.",
-    "Regime coherence 75/100 — the observed cross-asset tape is largely aligned.",
-    "The US10Y/QQQ link is not holding; that is where the tape's internal argument lives.",
+    "Regime coherence 56/100 — the tape is internally tense; confirmations and divergences are competing.",
+    "The BTC/QQQ link is not holding — a 3-session strain; that is where the tape's internal argument lives.",
     "Quietly building beneath the surface: accumulating liquidity stress (5/5) with no active alert — attention the tape is not currently paying. Also: persistent leadership concentration (5/5) with no active alert — attention the tape is not currently paying.",
     "The next scheduled resolution point is Australia CPI."
   ],
   "narrative_ar": [
     "صورة النظام تحركت عبر تحولات موثقة جديدة.",
-    "اتساق النظام 75/100 — حركة الأصول المرصودة متوافقة إلى حد كبير.",
-    "رابط US10Y/QQQ لا يصمد؛ وهناك يكمن الجدل الداخلي للسوق.",
+    "اتساق النظام 56/100 — السوق مشدود داخلياً؛ التأكيدات والانفصالات تتنافس.",
+    "رابط BTC/QQQ لا يصمد — إجهاد مستمر منذ 3 جلسات؛ وهناك يكمن الجدل الداخلي للسوق.",
     "يتراكم بهدوء تحت السطح: ضغط سيولة متراكم (5/5) دون تنبيه نشط — انتباه لا يوليه السوق حالياً. وكذلك: تركز قيادة مستمر (5/5) دون تنبيه نشط — انتباه لا يوليه السوق حالياً.",
     "نقطة الحسم المجدولة التالية هي Australia CPI."
   ],
@@ -421,7 +410,7 @@
       },
       {
         "date": "2026-12-23",
-        "state": "confirming"
+        "state": "diverging"
       }
     ],
     "breadth-link": [
@@ -505,9 +494,9 @@
       },
       {
         "date": "2026-12-23",
-        "state": "confirming"
+        "state": "neutral"
       }
     ]
   },
-  "convergence_note": "Convergence — coherence 75/100 (coherent); velocity accelerating; 6 confirming / 2 diverging links; 2 underpriced signal(s)."
+  "convergence_note": "Convergence — coherence 56/100 (tense); velocity accelerating; 4 confirming / 3 diverging links; 2 underpriced signal(s)."
 }
