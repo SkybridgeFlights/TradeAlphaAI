@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T23:49:48.569Z",
+  "generated_at": "2026-12-24T19:28:09.091Z",
   "source_layer": "liquidity-regime",
-  "regime": "macro_fragility",
-  "liquidity_state": "volatility_absorption",
-  "stability": "deteriorating",
+  "regime": "indeterminate",
+  "liquidity_state": "defensive_demand",
+  "stability": "indeterminate",
   "confidence": 89,
   "observed_dimensions": 8,
   "cross_asset_coherence": {
-    "score": 0.2,
+    "score": 0.6,
     "direction": "risk_on",
     "n": 5
   },
@@ -17,21 +17,18 @@
     "volatility": "compression",
     "yield": "neutral",
     "dollar": "neutral",
-    "defensive": "cyclical_leadership"
+    "defensive": "defensive_rotation"
   },
-  "narrative": "Cross-asset participation is incoherent beneath the surface, indicating macro fragility. Cross-asset coherence 0.2.",
-  "narrative_tags": [
-    "macro_fragility",
-    "deteriorating"
-  ],
+  "narrative": "Insufficient observed cross-asset data to classify the current structural regime.",
+  "narrative_tags": [],
   "attribution": {
     "market_state_source": "data/live-market-state.json",
-    "market_state_generated_at": "2026-12-23T23:49:46.739Z",
+    "market_state_generated_at": "2026-12-24T19:28:07.337Z",
     "market_state_age_hours": 0,
     "reaction_context": {
       "liquidity_stress": false
     },
     "providers": "FRED (rates/vol) + Finnhub (equities/sectors) via update-live-market-state"
   },
-  "note": null
+  "note": "Insufficient observed dimensions — regime indeterminate (no fabrication)."
 }
